@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://streetstyle.allwomenstalk.com/sitemap.xml

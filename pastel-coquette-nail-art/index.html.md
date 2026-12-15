@@ -1,9 +1,9 @@
 ---
 title: "Why the Pastel Coquette Aesthetic is Captivating Us All..."
-description: "The Enchanting Pastel Coquette Vibe; A Closer Look at the Design; Behind the Scenes: How It's Done; The Appeal of DND Gel; Are You Ready to Embrace This Trend?; More ..."
+description: "The Enchanting Pastel Coquette Vibe; A Closer Look at the Design; Behind the Scenes: How It's Done; The Appeal of DND Gel"
 url: "https://streetstyle.allwomenstalk.com/pastel-coquette-nail-art/"
 category: "streetstyle"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # Why the Pastel Coquette Aesthetic is Captivating Us All...

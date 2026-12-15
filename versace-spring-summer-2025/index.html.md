@@ -1,9 +1,9 @@
 ---
 title: "What Makes Versace’s Protea Style So Captivating..."
-description: "The Suede Sensation: A Jacket Like No Other; Meet the Protea Shoulder Bag: A Floral Fantasy; Embrace Your Unique Style with Versace; A Little About Versace’s Legacy; More ..."
+description: "The Suede Sensation: A Jacket Like No Other; Meet the Protea Shoulder Bag: A Floral Fantasy; Embrace Your Unique Style with Versace"
 url: "https://streetstyle.allwomenstalk.com/versace-spring-summer-2025/"
 category: "fashion"
-last_updated: "2026-09-03"
+last_updated: "2026-12-15"
 ---
 
 # What Makes Versace’s Protea Style So Captivating...
